@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    background-color: #030911;
+    color: #333;
+  }
+  .h{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+
+    background: linear-gradient(rgb(0, 0, 3) , rgb(14, 33, 102));
+  }
+.h:hover{
+      box-shadow: 0 5px 20px rgba(255, 255, 255, 0.2);
+      transition: all 0.8s;
+}
+  header {
+    text-align: center;
+    padding: 10px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+   
+  }
+
+  .logo{
+    margin-top: 20px;
+    width: 80px;
+    margin-bottom: 20px;
+    border-radius: 70%;
+    border: 4px solid #007bff;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
+    animation: fsa 2s infinite ease-in-out;
+  }
+
+  @keyframes fsa {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.7);
+    }
+    50% {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px 10px rgba(0, 123, 255, 0.4);
+    }
+    100% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.7);
+    }
+  }
+
+  .products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .product-card {
+    background-color: rgba(42, 135, 147, 0.873);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+  }
+
+  .product-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+
+  .price {
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 15px;
+  }
+
+  .buy-btn {
+    background-color: #009688;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .buy-btn:hover {
+    background-color: #00796b;
+  }
+
+  /* Popup Animation */
+  .product-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+    z-index: 1000;
+    transition: 0.4s ease-in-out;
+  }
+
+  .product-popup.active {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: none;
+    z-index: 900;
+  }
+
+  .overlay.active {
+    display: block;
+  }
+
+
+
+  footer{
+    height: 50px;
+  }
+  .foot{
+display: block;
+margin: auto;
+width: 200px;
+border-radius: 30%;
+animation: suquer2 1.5s ease-in-out;
+  }
+
+  @keyframes suquer1 {
+    0%{
+        transform: translateX(500px);
+    }
+
+    100%{
+        transform: translateX(0px);
+    }
+}
+@keyframes suquer2 {
+    0%{
+        transform: translateY(500px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+  }
